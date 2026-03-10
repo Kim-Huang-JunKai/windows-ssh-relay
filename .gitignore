@@ -16,3 +16,7 @@ tmp-e2e/
 !windows-ssh-dir.spec
 
 *.log
+
+build-*.bat
+examples.ps1
+release/
